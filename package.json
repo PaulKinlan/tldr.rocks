@@ -18,7 +18,7 @@
     "ava": "^5.2.0",
     "htmlclean": "^3.0.8",
     "hugo-bin": "^0.115.0",
-    "jsdom": "^22.1.0",
+    "jsdom": "^31.3.0",
     "linkedom": "^0.18.12",
     "minimist": "^1.2.8",
     "multiparty": "^4.2.3",
@@ -32,7 +32,7 @@
   },
   "type": "module",
   "devDependencies": {
-    "@types/jsdom": "^21.1.4",
+    "@types/jsdom": "^30.0.0",
     "@types/minimist": "^1.2.4"
   },
   "overrides": {
